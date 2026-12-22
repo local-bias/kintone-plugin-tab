@@ -1,7 +1,7 @@
-# kintone タブ表示プラグイン
+# 垂直タブプラグイン
 
-スクロールに追従する垂直方向のタブを追加します
+> [!IMPORTANT]
+> このリポジトリは [ribbit-kintone-plugins](https://github.com/local-bias/ribbit-kintone-plugins) に統合され、アーカイブされました。
+> 今後は [apps/tab](https://github.com/local-bias/ribbit-kintone-plugins/tree/main/apps/tab) をご利用ください。
 
-[kintoneプラグイン一覧](https://ribbit.konomi.app/kintone-plugin/)
-
-[ホームページ](https://konomi.app)
+kintone のレコード画面（追加・編集・詳細）に垂直タブを追加し、フィールド・グループ・スペース・ラベル・罫線の表示を切り替えるプラグインです。
